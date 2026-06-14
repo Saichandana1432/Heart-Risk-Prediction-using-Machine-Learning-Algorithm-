@@ -42,4 +42,3 @@ The script outputs the following metrics to evaluate performance:
 * **Accuracy Score**: Overall percentage of correct predictions.
 * **Classification Report**: Precision, recall, and F1-score for each class.
 * **Confusion Matrix**: A Seaborn heatmap showing true vs. predicted classifications.
-*
